@@ -2,7 +2,7 @@ import os
 
 # The Robots Moved In entry (v1, final pick): writes one joke line to entry.txt.
 
-ENTRY = "The office printer now orders its own ink, books its own repairs, and has a calendar invite titled \"Do not disturb\" every Friday."
+ENTRY = "The washing machine texts me when it's done, then texts my wife when I ignore it; even the laundry has an escalation policy."
 
 assert 1 <= len(ENTRY) <= 240, len(ENTRY)
 
