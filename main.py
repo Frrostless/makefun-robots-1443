@@ -2,7 +2,7 @@ import os
 
 # The Robots Moved In entry (v1, final pick): writes one joke line to entry.txt.
 
-ENTRY = "The automatic feeder knows the dog's dinner to the gram; the dog now sits by it at 5:59 and looks at me like I'm the backup system."
+ENTRY = "Our robot vacuum has mapped the house so well that Dad now asks it where his glasses are, and it pauses like it's disappointed."
 
 assert 1 <= len(ENTRY) <= 240, len(ENTRY)
 
